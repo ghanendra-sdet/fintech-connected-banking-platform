@@ -7,7 +7,7 @@
 | **Tooling** | Apache JMeter, Grafana |
 | **Environment** | Non-Production (Pre-Production / UAT Equivalent) |
 | **Prepared By** | QA — Ghanendra Yadav |
-| **Approved By** | Project Manager, *[Your Company Name]* |
+| **Approved By** | Project Manager |
 
 > This report has been adapted for portfolio purposes. All company names, personal names of
 > colleagues, and internal identifiers have been removed or replaced with generic role titles.

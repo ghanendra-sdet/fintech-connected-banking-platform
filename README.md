@@ -94,8 +94,6 @@ fee model.
   and correct fee deduction without touching customer funds
 - Logged, triaged, and tracked defects through their full lifecycle
 
-**Timeline:** `[Add Duration]`
-
 ---
 
 ## 🛠 Tech Stack & Tools Used
